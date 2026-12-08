@@ -1,9 +1,9 @@
 cask "ricochet" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "30c1e6af233c1d09c568e3d659d522f2d1f4443641c82db7e3bc92c0ca41edc0",
-         intel: "bd8c635497fd1fe01c7bab4dc8f9667f1d5667cc67432e839a4ecf8de1055183"
+  version "0.2.0"
+  sha256 arm:   "388b2d60ae12c6f587d92aa67a5f1b9da0dd411f99a489da99878937c76006e1",
+         intel: "3a050fdabea5c9eab74e5d2fea83a08b55a6f1efd40d28486bdb6cd5aebfbabc"
 
   url "https://github.com/alexringberg/homebrew-tap/releases/download/v#{version}/Ricochet_#{version}_#{arch}.dmg"
   name "Ricochet"
